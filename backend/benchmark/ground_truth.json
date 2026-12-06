@@ -1,0 +1,92 @@
+[
+  {
+    "id": "R01",
+    "image": "R01.png",
+    "source": "SROIE-style retail receipt (mixed DD/MM/YYYY date & legal entity)",
+    "vendor": "Starbucks Coffee",
+    "date": "2026-01-12",
+    "amount": 645.00,
+    "category": "Meals & Entertainment"
+  },
+  {
+    "id": "R02",
+    "image": "R02.png",
+    "source": "Indian cab trip receipt",
+    "vendor": "Uber India",
+    "date": "2026-01-14",
+    "amount": 420.50,
+    "category": "Travel & Transit"
+  },
+  {
+    "id": "R03",
+    "image": "R03.png",
+    "source": "Indian GST airline tax invoice (base fare + taxes vs Grand Total)",
+    "vendor": "IndiGo Airlines",
+    "date": "2026-01-18",
+    "amount": 6890.00,
+    "category": "Travel & Transit"
+  },
+  {
+    "id": "R04",
+    "image": "R04.png",
+    "source": "Indian GST hotel invoice (pre-GST subtotal + CGST/SGST vs Grand Total)",
+    "vendor": "Taj Krishna",
+    "date": "2026-01-22",
+    "amount": 11450.00,
+    "category": "Lodging"
+  },
+  {
+    "id": "R05",
+    "image": "R05.png",
+    "source": "SROIE-style stationery retail receipt",
+    "vendor": "Staples Office",
+    "date": "2026-02-02",
+    "amount": 1890.00,
+    "category": "Office Supplies"
+  },
+  {
+    "id": "R06",
+    "image": "R06.png",
+    "source": "Cafe receipt with DD/MM/YYYY date",
+    "vendor": "Third Wave Coffee",
+    "date": "2026-02-05",
+    "amount": 530.00,
+    "category": "Meals & Entertainment"
+  },
+  {
+    "id": "R07",
+    "image": "R07.png",
+    "source": "Cloud SaaS GST invoice",
+    "vendor": "AWS India",
+    "date": "2026-02-10",
+    "amount": 4950.00,
+    "category": "Software & SaaS"
+  },
+  {
+    "id": "R08",
+    "image": "R08.png",
+    "source": "Ride-hailing invoice (ANI Technologies / Ola Cabs)",
+    "vendor": "Ola Cabs",
+    "date": "2026-02-14",
+    "amount": 310.00,
+    "category": "Travel & Transit"
+  },
+  {
+    "id": "R09",
+    "image": "R09.png",
+    "source": "Hotel invoice with DD-MM-YY date & GST breakdown",
+    "vendor": "Marriott Suites",
+    "date": "2026-02-19",
+    "amount": 8200.00,
+    "category": "Lodging"
+  },
+  {
+    "id": "R10",
+    "image": "R10.png",
+    "source": "Bookstore & stationery receipt",
+    "vendor": "Crossword Bookstores",
+    "date": "2026-02-25",
+    "amount": 1120.00,
+    "category": "Office Supplies"
+  }
+]
